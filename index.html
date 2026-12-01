@@ -1,1 +1,216 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poshak Boutique | Luxury Ethnic Fashion</title>
+<meta name="description" content="Discover elegant ethnic fashion, bridal wear, designer suits and lehengas at Poshak Boutique.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#100e0c;color:#f8f1e5;font-family:Poppins,sans-serif}
+html{scroll-behavior:smooth}
+:root{--gold:#d5ad67;--black:#100e0c}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1200px;margin:auto}
+header{position:sticky;top:0;background:#100e0cf5;z-index:10;border-bottom:1px solid #b995553d}
+nav{height:80px;display:flex;justify-content:space-between;align-items:center}
+.logo{font:600 29px 'Playfair Display';color:var(--gold)}
+.logo span{display:block;font:10px Poppins;letter-spacing:5px;text-align:center;color:white}
+.links{display:flex;gap:27px;font-size:12px}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#17120b;padding:13px 24px;font-size:12px;font-weight:600;letter-spacing:1px}
+.hero{min-height:610px;display:flex;align-items:center;background:linear-gradient(90deg,#100e0c 5%,#100e0cbb 50%,#100e0c30),url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1800') center/cover}
+.hero-content{max-width:620px;padding:90px 0}
+.tag{color:var(--gold);letter-spacing:5px;font-size:11px}
+h1,h2,h3{font-family:'Playfair Display',serif}
+h1{font-size:clamp(45px,7vw,82px);line-height:1.12;margin:22px 0}
+h1 span{color:var(--gold)}
+.hero p{color:#d5c9b8;line-height:2;margin-bottom:30px}
+section{padding:85px 0}
+.heading{text-align:center;margin-bottom:45px}
+.heading h2{font-size:43px;margin:12px 0}
+.heading p{color:#aaa}
+.gold{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#1b1814;border:1px solid #b9955533;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:var(--gold)}
+.card img{width:100%;height:340px;object-fit:cover;display:block}
+.card-info{padding:23px}
+.card h3{font-size:25px;margin-bottom:8px}
+.card p{font-size:12px;color:#aaa;line-height:1.8}
+.about{background:#1b1814}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about img{width:100%;height:460px;object-fit:cover}
+.about h2{font-size:45px;margin:18px 0}
+.about p{color:#b8afa3;line-height:2;margin-bottom:25px}
+.offer{text-align:center;background:linear-gradient(#100e0ce8,#100e0ce8),url('https://images.unsplash.com/photo-1605763240000-7e93b172d754?w=1600') center/cover}
+.offer h2{font-size:48px;margin:20px}
+.offer p{color:#ccc;margin:0 auto 25px;max-width:600px;line-height:2}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery img{width:100%;height:260px;object-fit:cover}
+.contact{background:#1b1814}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact h2{font-size:40px;margin:15px 0}
+.contact p{color:#bbb;line-height:2;margin-bottom:15px}
+input,textarea{width:100%;padding:15px;background:#100e0c;border:1px solid #62513a;color:white;margin:7px 0;font-family:inherit}
+textarea{height:110px;resize:vertical}
+button{border:none;cursor:pointer}
+footer{padding:35px 0;text-align:center;color:#aaa;font-size:12px;border-top:1px solid #66502b}
+footer strong{font:25px 'Playfair Display';color:var(--gold)}
+.float{position:fixed;right:20px;bottom:20px;background:#25d366;color:white;padding:15px 20px;border-radius:35px;font-size:13px;z-index:20}
+@media(max-width:750px){
+.links{display:none}
+.hero{min-height:570px}
+.grid{grid-template-columns:1fr 1fr}
+.card img{height:230px}
+.about-grid,.contact-grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.heading h2{font-size:34px}
+.about img{height:320px}
+}
+@media(max-width:450px){.grid{grid-template-columns:1fr}.card img{height:330px}.hero-content{padding:70px 0}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a href="#home" class="logo">POSHAK<span>THE BOUTIQUE</span></a>
+<div class="links">
+<a href="#home">HOME</a>
+<a href="#collection">COLLECTION</a>
+<a href="#about">ABOUT</a>
+<a href="#offers">OFFERS</a>
+<a href="#contact">CONTACT</a>
+</div>
+<a href="#contact" class="btn">ENQUIRE NOW</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<div class="tag">ELEGANCE • TRADITION • STYLE</div>
+<h1>Wear Your<br><span>Elegance.</span></h1>
+<p>Discover the beauty of Indian ethnic fashion. Explore timeless styles, graceful designs and outfits for your most special moments.</p>
+<a href="#collection" class="btn">EXPLORE COLLECTION →</a>
+</div>
+</div>
+</section>
+
+<section id="collection">
+<div class="container">
+<div class="heading">
+<div class="tag">OUR COLLECTION</div>
+<h2>Designed to Make You <span class="gold">Shine</span></h2>
+<p>Discover your perfect style.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700" alt="Indian ethnic fashion">
+<div class="card-info"><h3>Bridal Wear</h3><p>Elegant outfits for your unforgettable celebrations.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e3?w=700" alt="Traditional Indian outfit">
+<div class="card-info"><h3>Designer Suits</h3><p>Graceful styles for everyday and special occasions.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700" alt="Designer fashion">
+<div class="card-info"><h3>Lehengas</h3><p>Celebrate every occasion with beautiful designs.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container about-grid">
+<img src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?w=900" alt="Fashion boutique collection">
+<div>
+<div class="tag">OUR STORY</div>
+<h2>Fashion With A Touch Of <span class="gold">Tradition</span></h2>
+<p>At Poshak Boutique, we celebrate the beauty of Indian ethnic fashion. Our goal is to help you discover styles that reflect your personality and make every occasion memorable.</p>
+<a href="#contact" class="btn">CONTACT US</a>
+</div>
+</div>
+</section>
+
+<section id="offers" class="offer">
+<div class="container">
+<div class="tag">SPECIAL OFFERS</div>
+<h2>Something Special <span class="gold">For You</span></h2>
+<p>Looking for the perfect outfit? Contact us to discover our latest collections, available offers and special packages.</p>
+<a href="#contact" class="btn">ASK ABOUT OFFERS</a>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="heading">
+<div class="tag">STYLE GALLERY</div>
+<h2>A Glimpse of <span class="gold">Elegance</span></h2>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500" alt="Ethnic fashion">
+<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e3?w=500" alt="Traditional wear">
+<img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500" alt="Fashion style">
+<img src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?w=500" alt="Boutique fashion">
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-grid">
+<div>
+<div class="tag">GET IN TOUCH</div>
+<h2>Let's Find Your <span class="gold">Perfect Look</span></h2>
+<p>Have a question about our collection? Contact Poshak Boutique for details and enquiries.</p>
+<p>📍 HUDA Market, Sector 40, Gurugram, Haryana, India</p>
+<p>📞 Contact number: Please confirm with the boutique.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Poshak+Boutique+Sector+40+Gurugram" class="btn" target="_blank">FIND US ON MAP</a>
+</div>
+<div>
+<h3 style="font-size:28px;margin-bottom:15px">Send an Enquiry</h3>
+<form id="enquiry">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Your Phone Number" required>
+<textarea id="message" placeholder="What are you looking for?" required></textarea>
+<button type="submit" class="btn">SEND ENQUIRY ON WHATSAPP →</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<strong>POSHAK BOUTIQUE</strong>
+<p>Elegance • Tradition • Style</p>
+<p>© 2026 Poshak Boutique. All Rights Reserved.</p>
+</div>
+</footer>
+
+<a class="float" href="#contact">WhatsApp Enquiry</a>
+
+<script>
+document.getElementById('enquiry').addEventListener('submit',function(e){
+e.preventDefault();
+const name=document.getElementById('name').value;
+const phone=document.getElementById('phone').value;
+const message=document.getElementById('message').value;
+const shopNumber='91XXXXXXXXXX';
+const text=`Hello Poshak Boutique!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AEnquiry: ${encodeURIComponent(message)}`;
+if(shopNumber.includes('X')){
+alert('Please add the boutique WhatsApp number in the website code before using the enquiry form.');
+return;
+}
+window.open('https://wa.me/'+shopNumber+'?text='+text,'_blank');
+});
+</script>
+</body>
+</html>
+
